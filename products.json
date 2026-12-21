@@ -18433,6 +18433,25 @@
         }
       ],
       "group": "实物类"
+    },
+    {
+      "id": "6b12d8ec03bc0a00011bfe10",
+      "url": "https://www.xiaohongshu.com/goods-detail/6b12d8ec03bc0a00011bfe10",
+      "xsecToken": "XBEA9q7aRN6Sg5pKccIwxVHt2lvozEAMFchvomhjz8raI=",
+      "name": "2026秋冬新款羊毛缎面流光口罩防风防寒保暖亲肤",
+      "price": 22.8,
+      "shopName": "暖冬好物铺的店",
+      "shopUrl": "https://www.xiaohongshu.com/shop/6b12a79543e089001594596b",
+      "shopSalesText": "已售1152",
+      "history": [
+        {
+          "time": "2026/12/21 13:55:12",
+          "date": "2026-12-21",
+          "sales": 1197,
+          "salesText": "已售1197"
+        }
+      ],
+      "group": "实物类"
     }
   ]
 }
