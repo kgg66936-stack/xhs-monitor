@@ -19642,6 +19642,25 @@
       "group": "实物类",
       "sales": 1371,
       "salesText": "已售1371"
+    },
+    {
+      "id": "6b275922a7e14a00011d6310",
+      "url": "https://www.xiaohongshu.com/goods-detail/6b275922a7e14a00011d6310",
+      "xsecToken": "XBbPEL-o6H9GN4XfQpDS-yDTw1rp7z3CcWjIWmQVBVjSU=",
+      "name": "岱野·原创小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
+      "price": 26,
+      "shopName": "岱野Daiwild的店",
+      "shopUrl": "https://www.xiaohongshu.com/shop/6ac5fa10d6e6a00015bf1be3",
+      "shopSalesText": "已售619",
+      "history": [
+        {
+          "time": "2026/12/23 13:20:44",
+          "date": "2026-12-23",
+          "sales": 411,
+          "salesText": "已售411"
+        }
+      ],
+      "group": "过年羊相关"
     }
   ]
 }
