@@ -911,6 +911,12 @@
           "date": "2026-12-23",
           "sales": 12000,
           "salesText": "已售1.2万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 12000,
+          "salesText": "已售1.2万"
         }
       ],
       "group": "ai工具",
@@ -1808,11 +1814,17 @@
           "date": "2026-12-23",
           "sales": 1200,
           "salesText": "已售1200"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1205,
+          "salesText": "已售1205"
         }
       ],
       "group": "ai工具",
-      "sales": 1200,
-      "salesText": "已售1200"
+      "sales": 1205,
+      "salesText": "已售1205"
     },
     {
       "id": "6a3c9fb05200e700015a4805",
@@ -2627,11 +2639,17 @@
           "date": "2026-12-23",
           "sales": 1714,
           "salesText": "已售1714"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1719,
+          "salesText": "已售1719"
         }
       ],
       "group": "英语成绩提升",
-      "sales": 1714,
-      "salesText": "已售1714"
+      "sales": 1719,
+      "salesText": "已售1719"
     },
     {
       "id": "6a41e9cb35beb10001883341",
@@ -3426,6 +3444,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 536,
+          "salesText": "已售536"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 536,
           "salesText": "已售536"
         }
@@ -4229,6 +4253,12 @@
           "date": "2026-12-23",
           "sales": 516,
           "salesText": "已售516"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 516,
+          "salesText": "已售516"
         }
       ],
       "group": "数学教学成绩提升",
@@ -5030,11 +5060,17 @@
           "date": "2026-12-23",
           "sales": 1453,
           "salesText": "已售1453"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1455,
+          "salesText": "已售1455"
         }
       ],
       "group": "ai工具",
-      "sales": 1453,
-      "salesText": "已售1453"
+      "sales": 1455,
+      "salesText": "已售1455"
     },
     {
       "id": "6a733758a36c1c000142fa41",
@@ -5829,6 +5865,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 31,
+          "salesText": "已售31"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 31,
           "salesText": "已售31"
         }
@@ -6626,6 +6668,12 @@
           "date": "2026-12-23",
           "sales": 244,
           "salesText": "已售244"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 244,
+          "salesText": "已售244"
         }
       ],
       "group": "ai工具",
@@ -7415,11 +7463,17 @@
           "date": "2026-12-23",
           "sales": 899,
           "salesText": "已售899"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 900,
+          "salesText": "已售900"
         }
       ],
       "group": "英语成绩提升",
-      "sales": 899,
-      "salesText": "已售899"
+      "sales": 900,
+      "salesText": "已售900"
     },
     {
       "id": "69ec4dfbd4c11100011b493f",
@@ -8198,11 +8252,17 @@
           "date": "2026-12-23",
           "sales": 2343,
           "salesText": "已售2343"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 2345,
+          "salesText": "已售2345"
         }
       ],
       "group": "英语成绩提升",
-      "sales": 2343,
-      "salesText": "已售2343"
+      "sales": 2345,
+      "salesText": "已售2345"
     },
     {
       "id": "6a0545560283e20001dd0743",
@@ -8975,6 +9035,12 @@
           "date": "2026-12-23",
           "sales": 1802,
           "salesText": "已售1802"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1802,
+          "salesText": "已售1802"
         }
       ],
       "group": "英语成绩提升",
@@ -9620,6 +9686,12 @@
           "date": "2026-12-23",
           "sales": 13000,
           "salesText": "已售1.3万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 13000,
+          "salesText": "已售1.3万"
         }
       ],
       "group": "ai工具",
@@ -10169,11 +10241,17 @@
           "date": "2026-12-23",
           "sales": 602,
           "salesText": "已售602"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 603,
+          "salesText": "已售603"
         }
       ],
       "group": "ai工具",
-      "sales": 602,
-      "salesText": "已售602"
+      "sales": 603,
+      "salesText": "已售603"
     },
     {
       "id": "6aa15ed113454400014be5b0",
@@ -10682,11 +10760,17 @@
           "date": "2026-12-23",
           "sales": 669,
           "salesText": "已售669"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 671,
+          "salesText": "已售671"
         }
       ],
       "group": "数学教学成绩提升",
-      "sales": 669,
-      "salesText": "已售669"
+      "sales": 671,
+      "salesText": "已售671"
     },
     {
       "id": "6a05433af3ef8300017c9e9f",
@@ -11111,11 +11195,17 @@
           "date": "2026-12-23",
           "sales": 896,
           "salesText": "已售896"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 897,
+          "salesText": "已售897"
         }
       ],
       "group": "数学教学成绩提升",
-      "sales": 896,
-      "salesText": "已售896"
+      "sales": 897,
+      "salesText": "已售897"
     },
     {
       "id": "6accdfc2a94f6b00012ef0df",
@@ -11516,6 +11606,12 @@
           "date": "2026-12-23",
           "sales": 15,
           "salesText": "已售15"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 15,
+          "salesText": "已售15"
         }
       ],
       "group": "数学教学成绩提升",
@@ -11849,6 +11945,12 @@
           "date": "2026-12-23",
           "sales": 16000,
           "salesText": "已售1.6万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 16000,
+          "salesText": "已售1.6万"
         }
       ],
       "group": "学科资料",
@@ -11860,7 +11962,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/686fab50cff6260001a62470",
       "xsecToken": "XBnptAWiaOV_E27t2yJ2m-IxCK7QfKzL_PNqlAIQESdWQ=",
       "name": "荔枝地理七八年级知识点总结PDF版复习提纲，人教、湘教等版本",
-      "price": 10,
+      "price": 10.0,
       "shopName": "夏夏生物的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6784ec899f33e70015865a86",
       "shopSalesText": "已售 1.6万",
@@ -12182,18 +12284,24 @@
           "date": "2026-12-23",
           "sales": 6374,
           "salesText": "已售6374"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 6390,
+          "salesText": "已售6390"
         }
       ],
       "group": "学科资料",
-      "sales": 6374,
-      "salesText": "已售6374"
+      "sales": 6390,
+      "salesText": "已售6390"
     },
     {
       "id": "686faf5f417c3f0001f983b0",
       "url": "https://www.xiaohongshu.com/goods-detail/686faf5f417c3f0001f983b0",
       "xsecToken": "XBqmAhAD1y5_83ZtuKVXIH04zWVfe5sDVuAJ-U9ZYhzl4=",
       "name": "荔枝地理七八年级默写小纸条PDF电子版实时发网盘，人教湘教版等",
-      "price": 10,
+      "price": 10.0,
       "shopName": "夏夏生物的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6784ec899f33e70015865a86",
       "shopSalesText": "已售 1.6万",
@@ -12521,11 +12629,17 @@
           "date": "2026-12-23",
           "sales": 2942,
           "salesText": "已售2942"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 2947,
+          "salesText": "已售2947"
         }
       ],
       "group": "学科资料",
-      "sales": 2942,
-      "salesText": "已售2942"
+      "sales": 2947,
+      "salesText": "已售2947"
     },
     {
       "id": "6ad8b8bdf1b8d50001aaae53",
@@ -12836,11 +12950,17 @@
           "date": "2026-12-23",
           "sales": 1098,
           "salesText": "已售1098"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1103,
+          "salesText": "已售1103"
         }
       ],
       "group": "ai工具",
-      "sales": 1098,
-      "salesText": "已售1098"
+      "sales": 1103,
+      "salesText": "已售1103"
     },
     {
       "id": "6ae2dc6a6c7a6b0001dbab71",
@@ -13151,6 +13271,12 @@
           "date": "2026-12-23",
           "sales": 49,
           "salesText": "已售49"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 49,
+          "salesText": "已售49"
         }
       ],
       "group": "ai工具",
@@ -13162,7 +13288,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6a02da265a83230001a7bd03",
       "xsecToken": "XBo1nOWrEiPeUWXNf0YAtof_I4-vl5hcQ5W_iMAiUlrGo=",
       "name": "所有视频交互课件合集包含后续更新",
-      "price": 10,
+      "price": 10.0,
       "shopName": "徐老师交互课件的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/697c96ffdc83d70015bb5c97",
       "shopSalesText": "已售4431",
@@ -13448,18 +13574,24 @@
           "date": "2026-12-23",
           "sales": 4508,
           "salesText": "已售4508"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 4523,
+          "salesText": "已售4523"
         }
       ],
       "group": "互动课件",
-      "sales": 4508,
-      "salesText": "已售4508"
+      "sales": 4523,
+      "salesText": "已售4523"
     },
     {
       "id": "6a0dd9488bf6590001545d89",
       "url": "https://www.xiaohongshu.com/goods-detail/6a0dd9488bf6590001545d89",
       "xsecToken": "XBFyM_blXtPviDJaAqH8pC5quTw2Amo7SPfsmdZgqOU7A=",
       "name": "【2026人教版】1-6数学交互课件（电子版）",
-      "price": 16,
+      "price": 16.0,
       "shopName": "乐爱数学的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6822d99e68c8ce001558aeaf",
       "shopSalesText": "已售2947",
@@ -13745,11 +13877,17 @@
           "date": "2026-12-23",
           "sales": 1505,
           "salesText": "已售1505"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1506,
+          "salesText": "已售1506"
         }
       ],
       "group": "互动课件",
-      "sales": 1505,
-      "salesText": "已售1505"
+      "sales": 1506,
+      "salesText": "已售1506"
     },
     {
       "id": "6adf21466c7a6b0001916f32",
@@ -13940,11 +14078,17 @@
           "date": "2026-12-23",
           "sales": 124000,
           "salesText": "已售12.4万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 125000,
+          "salesText": "已售12.5万"
         }
       ],
       "group": "实物类",
-      "sales": 124000,
-      "salesText": "已售12.4万"
+      "sales": 125000,
+      "salesText": "已售12.5万"
     },
     {
       "id": "6af06abdfa2b78000130b9e6",
@@ -14135,11 +14279,17 @@
           "date": "2026-12-23",
           "sales": 7203,
           "salesText": "已售7203"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 7206,
+          "salesText": "已售7206"
         }
       ],
       "group": "实物类",
-      "sales": 7203,
-      "salesText": "已售7203"
+      "sales": 7206,
+      "salesText": "已售7206"
     },
     {
       "id": "6afbedfd74844d0015753e7f",
@@ -14330,11 +14480,17 @@
           "date": "2026-12-23",
           "sales": 1568,
           "salesText": "已售1568"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1572,
+          "salesText": "已售1572"
         }
       ],
       "group": "实物类",
-      "sales": 1568,
-      "salesText": "已售1568"
+      "sales": 1572,
+      "salesText": "已售1572"
     },
     {
       "id": "6ae409cb7f46d50015c53641",
@@ -14523,6 +14679,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 18000,
+          "salesText": "已售1.8万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 18000,
           "salesText": "已售1.8万"
         }
@@ -14720,6 +14882,12 @@
           "date": "2026-12-23",
           "sales": 1491,
           "salesText": "已售1491"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1491,
+          "salesText": "已售1491"
         }
       ],
       "group": "实物类",
@@ -14731,7 +14899,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6922c45d2f4b4000015e6aa0",
       "xsecToken": "XBSeI2bsAEwECJr1MlFBaLw9egNdVWtC-J6dfyBrhIx3E=",
       "name": "(材质是静电玻璃贴，不是真布)布艺效果圣诞节布置玻璃贴橱窗装饰",
-      "price": 28,
+      "price": 28.0,
       "shopName": "YOOYOUNG乌托邦的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/66f51085a9bf3400163b026f",
       "shopSalesText": "已售 2.5万",
@@ -14913,6 +15081,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 19000,
+          "salesText": "已售1.9万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 19000,
           "salesText": "已售1.9万"
         }
@@ -15110,6 +15284,12 @@
           "date": "2026-12-23",
           "sales": 8551,
           "salesText": "已售8551"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 8551,
+          "salesText": "已售8551"
         }
       ],
       "group": "实物类",
@@ -15305,11 +15485,17 @@
           "date": "2026-12-23",
           "sales": 1790,
           "salesText": "已售1790"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1793,
+          "salesText": "已售1793"
         }
       ],
       "group": "实物类",
-      "sales": 1790,
-      "salesText": "已售1790"
+      "sales": 1793,
+      "salesText": "已售1793"
     },
     {
       "id": "6a96a7952f0e870001b83212",
@@ -15498,6 +15684,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 15000,
+          "salesText": "已售1.5万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 15000,
           "salesText": "已售1.5万"
         }
@@ -15695,11 +15887,17 @@
           "date": "2026-12-23",
           "sales": 1361,
           "salesText": "已售1361"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1365,
+          "salesText": "已售1365"
         }
       ],
       "group": "实物类",
-      "sales": 1361,
-      "salesText": "已售1361"
+      "sales": 1365,
+      "salesText": "已售1365"
     },
     {
       "id": "6af9132e138d8000015e4d75",
@@ -15890,18 +16088,24 @@
           "date": "2026-12-23",
           "sales": 2277,
           "salesText": "已售2277"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 2319,
+          "salesText": "已售2319"
         }
       ],
       "group": "实物类",
-      "sales": 2277,
-      "salesText": "已售2277"
+      "sales": 2319,
+      "salesText": "已售2319"
     },
     {
       "id": "6ae989d29c89c10001bbeff6",
       "url": "https://www.xiaohongshu.com/goods-detail/6ae989d29c89c10001bbeff6",
       "xsecToken": "XBM1kMxCCQ9VsQ-XDLwfUSEjt7KM7kwyb1hJVh0FVPs7s=",
       "name": "圣诞节松树桌旗装饰桌布桌搭桌垫餐桌装饰书桌装饰桌面布置",
-      "price": 42,
+      "price": 42.0,
       "shopName": "刘好好zai的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6aa53e0016d4a10015252d8f",
       "shopSalesText": "已售2022",
@@ -16085,11 +16289,17 @@
           "date": "2026-12-23",
           "sales": 3380,
           "salesText": "已售3380"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 3388,
+          "salesText": "已售3388"
         }
       ],
       "group": "实物类",
-      "sales": 3380,
-      "salesText": "已售3380"
+      "sales": 3388,
+      "salesText": "已售3388"
     },
     {
       "id": "6a6959202bf2dc000198ec75",
@@ -16278,6 +16488,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 21000,
+          "salesText": "已售2.1万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 21000,
           "salesText": "已售2.1万"
         }
@@ -16475,6 +16691,12 @@
           "date": "2026-12-23",
           "sales": 3417,
           "salesText": "已售3417"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 3417,
+          "salesText": "已售3417"
         }
       ],
       "group": "实物类",
@@ -16670,6 +16892,12 @@
           "date": "2026-12-23",
           "sales": 10000,
           "salesText": "已售1万"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 10000,
+          "salesText": "已售1万"
         }
       ],
       "group": "实物类",
@@ -16681,7 +16909,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b0087656eb7b10001560ba6",
       "xsecToken": "XB7vXe1HJe430gQIkEqDPMhiWuyPYUyLR_1Ym8Mx1GOTU=",
       "name": "圣诞树桌旗装饰新年餐桌布节日摆件圣诞节装饰用品",
-      "price": 61,
+      "price": 61.0,
       "shopName": "ssski的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6ae87fd7c1274e001575124b",
       "shopSalesText": "已售121",
@@ -16863,6 +17091,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 105,
+          "salesText": "已售105"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 105,
           "salesText": "已售105"
         }
@@ -17060,6 +17294,12 @@
           "date": "2026-12-23",
           "sales": 901,
           "salesText": "已售901"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 901,
+          "salesText": "已售901"
         }
       ],
       "group": "实物类",
@@ -17249,18 +17489,24 @@
           "date": "2026-12-23",
           "sales": 330,
           "salesText": "已售330"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 332,
+          "salesText": "已售332"
         }
       ],
       "group": "实物类",
-      "sales": 330,
-      "salesText": "已售330"
+      "sales": 332,
+      "salesText": "已售332"
     },
     {
       "id": "6a100a8de6f8790001350f19",
       "url": "https://www.xiaohongshu.com/goods-detail/6a100a8de6f8790001350f19",
       "xsecToken": "XB4O4Mk8AQczSAObZC2hyL6AIqVdLxu_SbAV7FL7BBlvA=",
       "name": "表达能力训练打卡，提升口才表达",
-      "price": 29,
+      "price": 29.0,
       "shopName": "琪琪练表达的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/691beb37cda0b5001554ce2e",
       "shopSalesText": "已售3557",
@@ -17438,11 +17684,17 @@
           "date": "2026-12-23",
           "sales": 2021,
           "salesText": "已售2021"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 2034,
+          "salesText": "已售2034"
         }
       ],
       "group": "口语表达",
-      "sales": 2021,
-      "salesText": "已售2021"
+      "sales": 2034,
+      "salesText": "已售2034"
     },
     {
       "id": "6af1451fb4835b0001e20cc0",
@@ -17627,18 +17879,24 @@
           "date": "2026-12-23",
           "sales": 301,
           "salesText": "已售301"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 309,
+          "salesText": "已售309"
         }
       ],
       "group": "口语表达",
-      "sales": 301,
-      "salesText": "已售301"
+      "sales": 309,
+      "salesText": "已售309"
     },
     {
       "id": "6ad2f0445217810001990a5b",
       "url": "https://www.xiaohongshu.com/goods-detail/6ad2f0445217810001990a5b",
       "xsecToken": "XBY4w7wwnJ89tJSva5guMe4rDew3zt190chvHdSTcPf7E=",
       "name": "开言练口才-朗读训练表达能力 轻松学会表达技巧提高说话口才11",
-      "price": 39,
+      "price": 39.0,
       "shopName": "漫车花语的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/679da787d1fd4f0015b48175",
       "shopSalesText": "已售 1.8万",
@@ -17798,6 +18056,12 @@
           "date": "2026-12-23",
           "sales": 139,
           "salesText": "已售139"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 139,
+          "salesText": "已售139"
         }
       ],
       "group": "口语表达",
@@ -17809,7 +18073,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6afb8a21a003dc00019c0cd9",
       "xsecToken": "XBMcdZVS_Jo3DKY4xhkQzLIrkxc7o3_CUvCCU-1UY6s3U=",
       "name": "稳稳表达：成人表达训练素材库朗读训练职场沟通社交表达技巧提升",
-      "price": 39,
+      "price": 39.0,
       "shopName": "SpeakNote的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/69e85580cfff760015af8b91",
       "shopSalesText": "已售24",
@@ -17969,18 +18233,24 @@
           "date": "2026-12-23",
           "sales": 96,
           "salesText": "已售96"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 103,
+          "salesText": "已售103"
         }
       ],
       "group": "口语表达",
-      "sales": 96,
-      "salesText": "已售96"
+      "sales": 103,
+      "salesText": "已售103"
     },
     {
       "id": "6af14fb0000edf0001430849",
       "url": "https://www.xiaohongshu.com/goods-detail/6af14fb0000edf0001430849",
       "xsecToken": "XBdosKAXouRDveD70GI5KFJGR_KtS17BBnGeo9H_XKkQ0=",
       "name": "开言练口才-朗读训练 轻松学会表达技巧科学提高说话口才",
-      "price": 39,
+      "price": 39.0,
       "shopName": "小王成长论socialization的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6845453d296cc00015b47d48",
       "shopSalesText": "已售7386",
@@ -18140,6 +18410,12 @@
           "date": "2026-12-23",
           "sales": 54,
           "salesText": "已售54"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 54,
+          "salesText": "已售54"
         }
       ],
       "group": "口语表达",
@@ -18151,7 +18427,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6ae1e685b341930001b23b78",
       "xsecToken": "XB-mUzwZfZe2LFwScWaRsnargGmvEjGbBUNgfJgO-QUws=",
       "name": "开言练口才-朗读训练表达能力 轻松学会表达技巧提高说话口才18",
-      "price": 39,
+      "price": 39.0,
       "shopName": "小画卷啊的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/68972253ce708600156f72d6",
       "shopSalesText": "已售6972",
@@ -18309,6 +18585,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 114,
+          "salesText": "已售114"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 114,
           "salesText": "已售114"
         }
@@ -18482,18 +18764,24 @@
           "date": "2026-12-23",
           "sales": 76,
           "salesText": "已售76"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 77,
+          "salesText": "已售77"
         }
       ],
       "group": "口语表达",
-      "sales": 76,
-      "salesText": "已售76"
+      "sales": 77,
+      "salesText": "已售77"
     },
     {
       "id": "6b00485513538b0001fee579",
       "url": "https://www.xiaohongshu.com/goods-detail/6b00485513538b0001fee579",
       "xsecToken": "XBi7hDmQdNqch6shFsw46Vpq0xDD5490b0fJXfOJAh1vY=",
       "name": "清述ClearSay·朗读训练：轻松学会表达技巧，科学练就好口才",
-      "price": 30,
+      "price": 30.0,
       "shopName": "植物韵律的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/68abbea11ee52c001554342a",
       "shopSalesText": "已售273",
@@ -18653,6 +18941,12 @@
           "date": "2026-12-23",
           "sales": 42,
           "salesText": "已售42"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 42,
+          "salesText": "已售42"
         }
       ],
       "group": "口语表达",
@@ -18664,7 +18958,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6af31b8fd97ce90001ffa5c0",
       "xsecToken": "XBca7e8QVmNHM05-vq01x-_Ntw2-hYQ_gvLJzbri4DZhs=",
       "name": "语见表达训练场：轻松提升表达能力",
-      "price": 38,
+      "price": 38.0,
       "shopName": "语见 表达的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6aef27aa40e1610015ae4eb2",
       "shopSalesText": "已售131",
@@ -18824,18 +19118,24 @@
           "date": "2026-12-23",
           "sales": 579,
           "salesText": "已售579"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 609,
+          "salesText": "已售609"
         }
       ],
       "group": "口语表达",
-      "sales": 579,
-      "salesText": "已售579"
+      "sales": 609,
+      "salesText": "已售609"
     },
     {
       "id": "6b0fe8db39415200012eb23c",
       "url": "https://www.xiaohongshu.com/goods-detail/6b0fe8db39415200012eb23c",
       "xsecToken": "XBleV1GWLSXo2o1mwArgR8YAh8H8r7AaGF5Go0vGGjDw4=",
       "name": "ClearSay清述-朗读训练 轻松学会表达技巧 科学提高说话口才",
-      "price": 39,
+      "price": 39.0,
       "shopName": "夏斑斓表达研习社的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/68f5ca28a95fb50015d31f56",
       "shopSalesText": "已售 1.6万",
@@ -18947,18 +19247,24 @@
           "date": "2026-12-23",
           "sales": 1487,
           "salesText": "已售1487"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1579,
+          "salesText": "已售1579"
         }
       ],
       "group": "口语表达",
-      "sales": 1487,
-      "salesText": "已售1487"
+      "sales": 1579,
+      "salesText": "已售1579"
     },
     {
       "id": "6b161f273733120001b08bbc",
       "url": "https://www.xiaohongshu.com/goods-detail/6b161f273733120001b08bbc",
       "xsecToken": "XB5hG_pxmM7dBKIsywnNZpjMLAt-wM4GLSXinQ8SLiPr4=",
       "name": "语落表达 每天10分钟练口才，把想说的话说清楚",
-      "price": 39,
+      "price": 39.0,
       "shopName": "语落日记（开口版）的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6aed47d0c4392e0015f68360",
       "shopSalesText": "已售53",
@@ -19058,6 +19364,12 @@
           "date": "2026-12-23",
           "sales": 7,
           "salesText": "已售7"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 7,
+          "salesText": "已售7"
         }
       ],
       "group": "口语表达",
@@ -19069,7 +19381,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b152af69f36910001ea7a96",
       "xsecToken": "XBVk1olmJqXi7MRUkqEhg-nKLeQTGsvb7P0RxIqW9DkOI=",
       "name": "语落表达 每天10分钟练口才，把想说的话说清楚",
-      "price": 39,
+      "price": 39.0,
       "shopName": "语落表达训练(开口版)的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6911cd17e7451a0015bda985",
       "shopSalesText": "已售2587",
@@ -19169,6 +19481,12 @@
           "date": "2026-12-23",
           "sales": 8,
           "salesText": "已售8"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 8,
+          "salesText": "已售8"
         }
       ],
       "group": "口语表达",
@@ -19180,7 +19498,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b164e7f01e89f00016f0a25",
       "xsecToken": "XBpCG4C_XItOYyrGQSewN-POdG0csrSrVrpYxXZEVO0BA=",
       "name": "半稿-表达能力训练工具职场面试演讲朗读复述练习系统口才训练",
-      "price": 39,
+      "price": 39.0,
       "shopName": "半稿 Draftless表达社的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6b0136d4d74e0400157a0867",
       "shopSalesText": "已售103",
@@ -19256,6 +19574,12 @@
           "date": "2026-12-23",
           "sales": 21,
           "salesText": "已售21"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 21,
+          "salesText": "已售21"
         }
       ],
       "group": "口语表达",
@@ -19267,7 +19591,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b1d0f11c0a35e000161109b",
       "xsecToken": "XBSo7moOB3_ARzgubk4dMqCQTafRScciF69wxoIyOsxOE=",
       "name": "练表达小程序-每天 10 分钟，科学练表达，你身边的表达私教",
-      "price": 39,
+      "price": 39.0,
       "shopName": "古月表达力复盘的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/69201dfe13f8ec001586a2de",
       "shopSalesText": "已售4796",
@@ -19331,11 +19655,17 @@
           "date": "2026-12-23",
           "sales": 355,
           "salesText": "已售355"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 445,
+          "salesText": "已售445"
         }
       ],
       "group": "口语表达",
-      "sales": 355,
-      "salesText": "已售355"
+      "sales": 445,
+      "salesText": "已售445"
     },
     {
       "id": "6ab223f568a9c10001054b24",
@@ -19394,11 +19724,17 @@
           "date": "2026-12-23",
           "sales": 70,
           "salesText": "已售70"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 75,
+          "salesText": "已售75"
         }
       ],
       "group": "ai工具",
-      "sales": 70,
-      "salesText": "已售70"
+      "sales": 75,
+      "salesText": "已售75"
     },
     {
       "id": "6b0e21b421616d0001db81a4",
@@ -19449,6 +19785,12 @@
         {
           "time": "2026-12-23 08:42:01",
           "date": "2026-12-23",
+          "sales": 25,
+          "salesText": "已售25"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
           "sales": 25,
           "salesText": "已售25"
         }
@@ -19502,11 +19844,17 @@
           "date": "2026-12-23",
           "sales": 8035,
           "salesText": "已售8035"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 8040,
+          "salesText": "已售8040"
         }
       ],
       "group": "实物类",
-      "sales": 8035,
-      "salesText": "已售8035"
+      "sales": 8040,
+      "salesText": "已售8040"
     },
     {
       "id": "6b1521b147efee000179b47b",
@@ -19553,11 +19901,17 @@
           "date": "2026-12-23",
           "sales": 685,
           "salesText": "已售685"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 707,
+          "salesText": "已售707"
         }
       ],
       "group": "实物类",
-      "sales": 685,
-      "salesText": "已售685"
+      "sales": 707,
+      "salesText": "已售707"
     },
     {
       "id": "6b2042692c5873000143dc6a",
@@ -19604,11 +19958,17 @@
           "date": "2026-12-23",
           "sales": 3976,
           "salesText": "已售3976"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 4098,
+          "salesText": "已售4098"
         }
       ],
       "group": "实物类",
-      "sales": 3976,
-      "salesText": "已售3976"
+      "sales": 4098,
+      "salesText": "已售4098"
     },
     {
       "id": "6b12d8ec03bc0a00011bfe10",
@@ -19637,18 +19997,24 @@
           "date": "2026-12-23",
           "sales": 1371,
           "salesText": "已售1371"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 1471,
+          "salesText": "已售1471"
         }
       ],
       "group": "实物类",
-      "sales": 1371,
-      "salesText": "已售1371"
+      "sales": 1471,
+      "salesText": "已售1471"
     },
     {
       "id": "6b275922a7e14a00011d6310",
       "url": "https://www.xiaohongshu.com/goods-detail/6b275922a7e14a00011d6310",
       "xsecToken": "XBbPEL-o6H9GN4XfQpDS-yDTw1rp7z3CcWjIWmQVBVjSU=",
       "name": "岱野·原创小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
-      "price": 26,
+      "price": 16.0,
       "shopName": "岱野Daiwild的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6ac5fa10d6e6a00015bf1be3",
       "shopSalesText": "已售619",
@@ -19658,9 +20024,17 @@
           "date": "2026-12-23",
           "sales": 411,
           "salesText": "已售411"
+        },
+        {
+          "time": "2026-12-24 11:05:03",
+          "date": "2026-12-24",
+          "sales": 701,
+          "salesText": "已售701"
         }
       ],
-      "group": "过年羊相关"
+      "group": "过年羊相关",
+      "sales": 701,
+      "salesText": "已售701"
     }
   ]
 }
