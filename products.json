@@ -17773,6 +17773,25 @@
       "group": "过年羊相关",
       "sales": 876,
       "salesText": "已售876"
+    },
+    {
+      "id": "6b13ce3ffface2000143238d",
+      "url": "https://www.xiaohongshu.com/goods-detail/6b13ce3ffface2000143238d",
+      "xsecToken": "XB-SxPT4ib2JDM6rLDQ5lpV3s_EmlQsuJZh7sNuYnBA6g=",
+      "name": "懒羊羊钩织diy材料包手工小羊玩偶钩织材料包羊年礼物",
+      "price": 30.98,
+      "shopName": "小斯酱 ovo的店",
+      "shopUrl": "https://www.xiaohongshu.com/shop/689f3a50425ce00015b49a15",
+      "shopSalesText": "已售 6万",
+      "history": [
+        {
+          "time": "2026/12/25 09:22:30",
+          "date": "2026-12-25",
+          "sales": 12000,
+          "salesText": "已售1.2万+"
+        }
+      ],
+      "group": "过年羊相关"
     }
   ]
 }
