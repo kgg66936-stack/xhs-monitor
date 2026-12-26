@@ -2235,7 +2235,7 @@
       "shopSalesText": "已售1152",
       "history": [
         {
-          "time": "2026/12/21 13:55:12",
+          "time": "2026-12-21 13:55:12",
           "date": "2026-12-21",
           "sales": 1197,
           "salesText": "已售1197"
@@ -2280,7 +2280,7 @@
       "shopSalesText": "已售619",
       "history": [
         {
-          "time": "2026/12/23 13:20:44",
+          "time": "2026-12-23 13:20:44",
           "date": "2026-12-23",
           "sales": 411,
           "salesText": "已售411"
@@ -2313,15 +2313,15 @@
       "shopSalesText": "已售 6万",
       "history": [
         {
-          "time": "2026/12/25 09:22:30",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 12000,
-          "salesText": "已售1.2万+"
+          "sales": 13000,
+          "salesText": "已售1.3万"
         }
       ],
       "group": "懒羊羊钩织diy材料包",
-      "sales": 12000,
-      "salesText": "已售1.2万+"
+      "sales": 13000,
+      "salesText": "已售1.3万"
     },
     {
       "id": "6b2aa5fe02a0170001c504f1",
@@ -2334,15 +2334,15 @@
       "shopSalesText": "已售9751",
       "history": [
         {
-          "time": "2026/12/25 09:27:49",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 122,
-          "salesText": "已售122"
+          "sales": 137,
+          "salesText": "已售137"
         }
       ],
       "group": "小羊胸针",
-      "sales": 122,
-      "salesText": "已售122"
+      "sales": 137,
+      "salesText": "已售137"
     },
     {
       "id": "6b29f0135ca88700152cee66",
@@ -2355,15 +2355,15 @@
       "shopSalesText": "已售274",
       "history": [
         {
-          "time": "2026/12/25 09:32:16",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 310,
-          "salesText": "已售310"
+          "sales": 1276,
+          "salesText": "已售1276"
         }
       ],
       "group": "小羊胸针",
-      "sales": 310,
-      "salesText": "已售310"
+      "sales": 1276,
+      "salesText": "已售1276"
     },
     {
       "id": "6b29e9fcde1d820015ab066e",
@@ -2376,15 +2376,15 @@
       "shopSalesText": "已售784",
       "history": [
         {
-          "time": "2026/12/25 09:32:40",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 209,
-          "salesText": "已售209"
+          "sales": 218,
+          "salesText": "已售218"
         }
       ],
       "group": "小羊胸针",
-      "sales": 209,
-      "salesText": "已售209"
+      "sales": 218,
+      "salesText": "已售218"
     },
     {
       "id": "6b1abab9b8ed580001701959",
@@ -2397,15 +2397,15 @@
       "shopSalesText": "已售3624",
       "history": [
         {
-          "time": "2026/12/25 16:12:32",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 622,
-          "salesText": "已售622"
+          "sales": 677,
+          "salesText": "已售677"
         }
       ],
       "group": "懒羊羊钩织diy材料包",
-      "sales": 622,
-      "salesText": "已售622"
+      "sales": 677,
+      "salesText": "已售677"
     }
   ]
 }
