@@ -2710,6 +2710,7 @@ const LOCAL_DATA_CACHE_TTL_MS = 15 * 60 * 1000;
 const LOCAL_UPDATE_API = 'http://127.0.0.1:8765';
 let pendingLocalCacheSync = null;
 let localUpdatePollingTimer = null;
+let localUpdateWasRunning = false;
 
 function normalizeData(data) {
     if (Array.isArray(data)) {
@@ -2762,6 +2763,11 @@ function getLatestHistoryTime(data) {
     return latest;
 }
 
+function formatDelta(value) {
+    if (value === null || value === undefined || Number.isNaN(value)) return '-';
+    return value >= 0 ? `+${value}` : `${value}`;
+}
+
 function mergeProductHistory(targetProduct, remoteProduct) {
     if (!remoteProduct || !Array.isArray(remoteProduct.history) || remoteProduct.history.length === 0) {
         return targetProduct;
@@ -2797,7 +2803,8 @@ function mergeProductHistory(targetProduct, remoteProduct) {
         if (latestRec && latestRec.salesText) targetProduct.salesText = latestRec.salesText;
         if (remoteProduct.price !== undefined && remoteProduct.price !== null) targetProduct.price = remoteProduct.price;
         if (remoteProduct.name) targetProduct.name = remoteProduct.name;
-        if (remoteProduct.shop) targetProduct.shop = remoteProduct.shop;
+        if (remoteProduct.shopName) targetProduct.shopName = remoteProduct.shopName;
+        if (remoteProduct.shopUrl) targetProduct.shopUrl = remoteProduct.shopUrl;
         if (remoteProduct.shopSalesText) targetProduct.shopSalesText = remoteProduct.shopSalesText;
     }
     return targetProduct;
@@ -2974,12 +2981,25 @@ function applyLocalUpdateStatus(data) {
     }
 
     if (data.running) {
+        localUpdateWasRunning = true;
         setLocalUpdateUi('正在本机抓取，请稍等...', 'running', '更新中...');
         startLocalUpdatePolling();
         return;
     }
 
-    setLocalUpdateUi('本机服务在线');
+    if (localUpdateWasRunning) {
+        localUpdateWasRunning = false;
+        if (data.last_exit_code === 0) {
+            clearLocalDataCache();
+            setLocalUpdateUi('更新完成！约 1 分钟后按 Ctrl+F5 刷新查看最新数据');
+        } else {
+            setLocalUpdateUi(`本机更新失败（退出码 ${data.last_exit_code}），请查看日志`, 'error');
+        }
+    } else if (data.last_exit_code && data.last_exit_code !== 0) {
+        setLocalUpdateUi(`上次更新失败（退出码 ${data.last_exit_code}）`, 'error');
+    } else {
+        setLocalUpdateUi('本机服务在线');
+    }
 
     stopLocalUpdatePolling();
 }
@@ -3131,8 +3151,8 @@ function buildCard(product) {
     const previous = daily.length >= 2 ? daily[daily.length - 2] : null;
 
     const currentSales = current.sales || 0;
-    const todayText = current.increase !== null ? `+${current.increase}` : '-';
-    const yesterdayText = previous && previous.increase !== null ? `+${previous.increase}` : '-';
+    const todayText = formatDelta(current.increase);
+    const yesterdayText = previous ? formatDelta(previous.increase) : '-';
     const latestLabel = current.date ? `${formatDateMonthDay(current.date)} 增量` : '最新日增量';
     const previousLabel = previous?.date ? `${formatDateMonthDay(previous.date)} 增量` : '上一日增量';
     const price = product.price ? `￥${product.price}` : '-';
@@ -3316,7 +3336,7 @@ async function saveProductsToGitHub() {
         'Content-Type': 'application/json',
     };
     const base = `https://api.github.com/repos/${GH_REPO}/contents/`;
-    const response = await fetch(base + 'products.json', { headers });
+    const response = await fetch(base + 'products.json', { headers, cache: 'no-store' });
     const fileInfo = await response.json();
 
     if (!fileInfo.sha) {
@@ -3429,8 +3449,8 @@ function openDetailModal(id) {
     document.getElementById('detail-growth').textContent = growth7d;
     document.getElementById('detail-latest-label').textContent = current.date ? `${formatDateMonthDay(current.date)} 增量` : '最新日增量';
     document.getElementById('detail-previous-label').textContent = yesterday?.date ? `${formatDateMonthDay(yesterday.date)} 增量` : '上一日增量';
-    document.getElementById('detail-today').textContent = current.increase !== null ? `+${current.increase}` : '+0';
-    document.getElementById('detail-yesterday').textContent = yesterday && yesterday.increase !== null ? `+${yesterday.increase}` : '-';
+    document.getElementById('detail-today').textContent = current.increase !== null ? formatDelta(current.increase) : '+0';
+    document.getElementById('detail-yesterday').textContent = yesterday ? formatDelta(yesterday.increase) : '-';
 
     document.querySelectorAll('.detail-range-btn').forEach((button, index) => {
         button.className = index === 0
@@ -3466,7 +3486,7 @@ function applyDetailRange(range) {
     table.innerHTML = filtered.slice().reverse().map(item => `
         <div class="grid grid-cols-2 items-center py-3 text-sm border-b border-slate-50 last:border-0">
             <span class="text-slate-400 font-black">${range === 'monthly' ? item.date : formatDateShort(item.date)}</span>
-            <span class="text-right text-blue-600 font-black">${item.increase !== null && item.increase !== 0 ? '+' + item.increase : (item.increase === 0 ? '0' : '+0')}</span>
+            <span class="text-right text-blue-600 font-black">${item.increase !== null ? (item.increase === 0 ? '0' : formatDelta(item.increase)) : '+0'}</span>
         </div>
     `).join('');
 
