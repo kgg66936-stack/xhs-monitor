@@ -2257,7 +2257,7 @@ window.__XHS_DATA__ = {
       "shopSalesText": "已售1152",
       "history": [
         {
-          "time": "2026/12/21 13:55:12",
+          "time": "2026-12-21 13:55:12",
           "date": "2026-12-21",
           "sales": 1197,
           "salesText": "已售1197"
@@ -2302,7 +2302,7 @@ window.__XHS_DATA__ = {
       "shopSalesText": "已售619",
       "history": [
         {
-          "time": "2026/12/23 13:20:44",
+          "time": "2026-12-23 13:20:44",
           "date": "2026-12-23",
           "sales": 411,
           "salesText": "已售411"
@@ -2335,15 +2335,15 @@ window.__XHS_DATA__ = {
       "shopSalesText": "已售 6万",
       "history": [
         {
-          "time": "2026/12/25 09:22:30",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 12000,
-          "salesText": "已售1.2万+"
+          "sales": 13000,
+          "salesText": "已售1.3万"
         }
       ],
       "group": "懒羊羊钩织diy材料包",
-      "sales": 12000,
-      "salesText": "已售1.2万+"
+      "sales": 13000,
+      "salesText": "已售1.3万"
     },
     {
       "id": "6b2aa5fe02a0170001c504f1",
@@ -2356,15 +2356,15 @@ window.__XHS_DATA__ = {
       "shopSalesText": "已售9751",
       "history": [
         {
-          "time": "2026/12/25 09:27:49",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 122,
-          "salesText": "已售122"
+          "sales": 137,
+          "salesText": "已售137"
         }
       ],
       "group": "小羊胸针",
-      "sales": 122,
-      "salesText": "已售122"
+      "sales": 137,
+      "salesText": "已售137"
     },
     {
       "id": "6b29f0135ca88700152cee66",
@@ -2377,15 +2377,15 @@ window.__XHS_DATA__ = {
       "shopSalesText": "已售274",
       "history": [
         {
-          "time": "2026/12/25 09:32:16",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 310,
-          "salesText": "已售310"
+          "sales": 1276,
+          "salesText": "已售1276"
         }
       ],
       "group": "小羊胸针",
-      "sales": 310,
-      "salesText": "已售310"
+      "sales": 1276,
+      "salesText": "已售1276"
     },
     {
       "id": "6b29e9fcde1d820015ab066e",
@@ -2398,15 +2398,15 @@ window.__XHS_DATA__ = {
       "shopSalesText": "已售784",
       "history": [
         {
-          "time": "2026/12/25 09:32:40",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 209,
-          "salesText": "已售209"
+          "sales": 218,
+          "salesText": "已售218"
         }
       ],
       "group": "小羊胸针",
-      "sales": 209,
-      "salesText": "已售209"
+      "sales": 218,
+      "salesText": "已售218"
     },
     {
       "id": "6b1abab9b8ed580001701959",
@@ -2419,15 +2419,15 @@ window.__XHS_DATA__ = {
       "shopSalesText": "已售3624",
       "history": [
         {
-          "time": "2026/12/25 16:12:32",
+          "time": "2026-12-25 23:06:05",
           "date": "2026-12-25",
-          "sales": 622,
-          "salesText": "已售622"
+          "sales": 677,
+          "salesText": "已售677"
         }
       ],
       "group": "懒羊羊钩织diy材料包",
-      "sales": 622,
-      "salesText": "已售622"
+      "sales": 677,
+      "salesText": "已售677"
     }
   ]
 };
@@ -2732,13 +2732,30 @@ function sameData(a, b) {
     return JSON.stringify(normalizeData(a)) === JSON.stringify(normalizeData(b));
 }
 
+function normalizeTimestamp(value) {
+    const text = String(value || '').trim();
+    if (!text) return '';
+    const match = text.match(/^(\d{4})[\/-](\d{1,2})[\/-](\d{1,2})(?:[ T](\d{1,2}):(\d{1,2})(?::(\d{1,2}))?)?/);
+    if (!match) return text.replace(/\//g, '-');
+    const [, y, m, d, hh = '00', mm = '00', ss = '00'] = match;
+    const pad = (v) => String(v).padStart(2, '0');
+    return `${y}-${pad(m)}-${pad(d)} ${pad(hh)}:${pad(mm)}:${pad(ss)}`;
+}
+
+function formatLocalDateTime(now = new Date()) {
+    const pad = (v) => String(v).padStart(2, '0');
+    const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+    const time = `${date} ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+    return { date, time };
+}
+
 function getLatestHistoryTime(data) {
     const normalized = normalizeData(data);
     let latest = '';
     normalized.products.forEach(product => {
         if (!Array.isArray(product.history)) return;
         product.history.forEach(item => {
-            const t = String(item?.time || item?.date || '');
+            const t = normalizeTimestamp(item?.time || item?.date || '');
             if (t > latest) latest = t;
         });
     });
@@ -2752,10 +2769,12 @@ function mergeProductHistory(targetProduct, remoteProduct) {
     const byDate = new Map();
     const putRecord = (record) => {
         if (!record) return;
-        const dateKey = String(record.date || String(record.time || '').slice(0, 10));
+        const normTime = normalizeTimestamp(record.time || record.date || '');
+        const dateKey = String(record.date || normTime.slice(0, 10)).replace(/\//g, '-');
         if (!dateKey) return;
         const prev = byDate.get(dateKey);
-        if (!prev || String(record.time || '') >= String(prev.time || '')) {
+        const prevTime = prev ? normalizeTimestamp(prev.time || prev.date || '') : '';
+        if (!prev || normTime >= prevTime) {
             byDate.set(dateKey, record);
         }
     };
@@ -2763,13 +2782,13 @@ function mergeProductHistory(targetProduct, remoteProduct) {
     remoteProduct.history.forEach(putRecord);
 
     const mergedHistory = Array.from(byDate.values()).sort((a, b) =>
-        String(a.date || a.time || '').localeCompare(String(b.date || b.time || ''))
+        normalizeTimestamp(a.date || a.time || '').localeCompare(normalizeTimestamp(b.date || b.time || ''))
     );
 
     const localLast = (Array.isArray(targetProduct.history) && targetProduct.history.length > 0)
-        ? String(targetProduct.history[targetProduct.history.length - 1]?.time || '')
+        ? normalizeTimestamp(targetProduct.history[targetProduct.history.length - 1]?.time || '')
         : '';
-    const remoteLast = String(remoteProduct.history[remoteProduct.history.length - 1]?.time || '');
+    const remoteLast = normalizeTimestamp(remoteProduct.history[remoteProduct.history.length - 1]?.time || '');
 
     targetProduct.history = mergedHistory;
     if (remoteLast > localLast) {
@@ -3018,7 +3037,7 @@ function refreshSummary() {
     let lastTime = '';
     products.forEach(product => {
         if (product.history && product.history.length) {
-            const time = product.history[product.history.length - 1].time;
+            const time = normalizeTimestamp(product.history[product.history.length - 1].time);
             if (time > lastTime) lastTime = time;
         }
     });
@@ -3244,8 +3263,7 @@ function parseProduct() {
             shopUrl: sellerH5.link || '',
             shopSalesText: sellerH5.salesVolume || '',
             history: [{
-                time: new Date().toLocaleString('zh-CN'),
-                date: new Date().toISOString().slice(0, 10),
+                ...formatLocalDateTime(),
                 sales: parseSalesNumber(priceH5.itemAnalysisDataText || ''),
                 salesText: priceH5.itemAnalysisDataText || '',
             }],
