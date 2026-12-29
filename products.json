@@ -2765,6 +2765,25 @@
         }
       ],
       "group": "备选选品"
+    },
+    {
+      "id": "6b26aa758bbabc0001da2a9b",
+      "url": "https://www.xiaohongshu.com/goods-detail/6b26aa758bbabc0001da2a9b",
+      "xsecToken": "XBoQXGgYW2bydYC9t3U2lbo6Aw7ChUp_C8e6FfCJ9Wgpk=",
+      "name": "朝羊【新年礼物】毛绒香氛公仔玩偶三羊圣诞送女友z闺蜜生日xs",
+      "price": 89,
+      "shopName": "朝羊在外地的店",
+      "shopUrl": "https://www.xiaohongshu.com/shop/6b2692743b094e001520512d",
+      "shopSalesText": "已售1569",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "time": "2026-12-29 17:03:22",
+          "sales": 1926,
+          "salesText": "已售1926"
+        }
+      ],
+      "group": "备选选品"
     }
   ]
 }
