@@ -2418,7 +2418,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b275922a7e14a00011d6310",
       "xsecToken": "XBbPEL-o6H9GN4XfQpDS-yDTw1rp7z3CcWjIWmQVBVjSU=",
       "name": "岱野·原创小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
-      "price": 15.0,
+      "price": 15,
       "shopName": "岱野Daiwild的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6ac5fa10d6e6a00015bf1be3",
       "shopSalesText": "已售619",
@@ -2508,7 +2508,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b2aa5fe02a0170001c504f1",
       "xsecToken": "XB3_uAJUN25PM-GoNVCHj3s9bvL0hUEn9QG0X9GaQ5uJA=",
       "name": "【前50单15】小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
-      "price": 29.0,
+      "price": 29,
       "shopName": "贩卖饰光的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/692be7931c548b0015132feb",
       "shopSalesText": "已售9751",
@@ -2664,7 +2664,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b20e183417d6c0001536760",
       "xsecToken": "XBCIzNWP2PQITFY1T0lM5SjRAuVmAyKByc72089KROrM4=",
       "name": "2027新年心愿卡可爱小羊春节装饰墙面布置新年装饰品年会活动道具",
-      "price": 10.0,
+      "price": 10,
       "shopName": "印小印的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6a82c1af84734c0015d41c8b",
       "shopSalesText": "已售4675",
@@ -2727,6 +2727,25 @@
       "group": "备选选品",
       "sales": 51,
       "salesText": "已售51"
+    },
+    {
+      "id": "6b2badf11fa4f00015c903a9",
+      "url": "https://www.xiaohongshu.com/goods-detail/6b2badf11fa4f00015c903a9",
+      "xsecToken": "XBQVW9lLIqyFvkncwifBQ1TVaQBnh_-27ofH7h1As7TRc=",
+      "name": "原创小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
+      "price": 24.9,
+      "shopName": "Sports水蜜桃🍑的店",
+      "shopUrl": "https://www.xiaohongshu.com/shop/6a169be2e1d7800016ad0382",
+      "shopSalesText": "已售915",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "time": "2026-12-29 16:42:28",
+          "sales": 880,
+          "salesText": "已售880"
+        }
+      ],
+      "group": "小羊胸针"
     }
   ]
 }
