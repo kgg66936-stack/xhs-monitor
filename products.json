@@ -683,6 +683,12 @@
           "date": "2026-12-29",
           "sales": 13000,
           "salesText": "已售1.3万"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 13000,
+          "salesText": "已售1.3万"
         }
       ],
       "group": "ai工具",
@@ -1268,6 +1274,12 @@
           "date": "2026-12-29",
           "sales": 604,
           "salesText": "已售604"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 604,
+          "salesText": "已售604"
         }
       ],
       "group": "ai工具",
@@ -1619,11 +1631,17 @@
           "date": "2026-12-29",
           "sales": 1110,
           "salesText": "已售1110"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 1113,
+          "salesText": "已售1113"
         }
       ],
       "group": "ai工具",
-      "sales": 1110,
-      "salesText": "已售1110"
+      "sales": 1113,
+      "salesText": "已售1113"
     },
     {
       "id": "6ae2dc6a6c7a6b0001dbab71",
@@ -1970,6 +1988,12 @@
           "date": "2026-12-29",
           "sales": 49,
           "salesText": "已售49"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 49,
+          "salesText": "已售49"
         }
       ],
       "group": "ai工具",
@@ -2201,11 +2225,17 @@
           "date": "2026-12-29",
           "sales": 131000,
           "salesText": "已售13.1万"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 132000,
+          "salesText": "已售13.2万"
         }
       ],
       "group": "羊毛口罩",
-      "sales": 131000,
-      "salesText": "已售13.1万"
+      "sales": 132000,
+      "salesText": "已售13.2万"
     },
     {
       "id": "6ab223f568a9c10001054b24",
@@ -2300,11 +2330,17 @@
           "date": "2026-12-29",
           "sales": 93,
           "salesText": "已售93"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 96,
+          "salesText": "已售96"
         }
       ],
       "group": "ai工具",
-      "sales": 90,
-      "salesText": "已售90"
+      "sales": 96,
+      "salesText": "已售96"
     },
     {
       "id": "6b1521b147efee000179b47b",
@@ -2387,6 +2423,12 @@
           "date": "2026-12-29",
           "sales": 263,
           "salesText": "已售263"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 263,
+          "salesText": "已售263"
         }
       ],
       "group": "备选选品",
@@ -2456,18 +2498,24 @@
           "date": "2026-12-29",
           "sales": 1729,
           "salesText": "已售1729"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 1746,
+          "salesText": "已售1746"
         }
       ],
       "group": "羊毛口罩",
-      "sales": 1695,
-      "salesText": "已售1695"
+      "sales": 1746,
+      "salesText": "已售1746"
     },
     {
       "id": "6b275922a7e14a00011d6310",
       "url": "https://www.xiaohongshu.com/goods-detail/6b275922a7e14a00011d6310",
       "xsecToken": "XBbPEL-o6H9GN4XfQpDS-yDTw1rp7z3CcWjIWmQVBVjSU=",
       "name": "岱野·原创小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
-      "price": 15,
+      "price": 15.0,
       "shopName": "岱野Daiwild的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6ac5fa10d6e6a00015bf1be3",
       "shopSalesText": "已售619",
@@ -2513,11 +2561,17 @@
           "date": "2026-12-29",
           "sales": 1401,
           "salesText": "已售1401"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 1420,
+          "salesText": "已售1420"
         }
       ],
       "group": "小羊胸针",
-      "sales": 1378,
-      "salesText": "已售1378"
+      "sales": 1420,
+      "salesText": "已售1420"
     },
     {
       "id": "6b13ce3ffface2000143238d",
@@ -2558,18 +2612,24 @@
           "date": "2026-12-29",
           "sales": 15000,
           "salesText": "已售1.5万"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 15000,
+          "salesText": "已售1.5万"
         }
       ],
       "group": "懒羊羊钩织diy材料包",
-      "sales": 14000,
-      "salesText": "已售1.4万"
+      "sales": 15000,
+      "salesText": "已售1.5万"
     },
     {
       "id": "6b2aa5fe02a0170001c504f1",
       "url": "https://www.xiaohongshu.com/goods-detail/6b2aa5fe02a0170001c504f1",
       "xsecToken": "XB3_uAJUN25PM-GoNVCHj3s9bvL0hUEn9QG0X9GaQ5uJA=",
       "name": "【前50单15】小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
-      "price": 29,
+      "price": 29.0,
       "shopName": "贩卖饰光的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/692be7931c548b0015132feb",
       "shopSalesText": "已售9751",
@@ -2603,11 +2663,17 @@
           "date": "2026-12-29",
           "sales": 232,
           "salesText": "已售232"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 236,
+          "salesText": "已售236"
         }
       ],
       "group": "小羊胸针",
-      "sales": 212,
-      "salesText": "已售212"
+      "sales": 236,
+      "salesText": "已售236"
     },
     {
       "id": "6b29f0135ca88700152cee66",
@@ -2648,11 +2714,17 @@
           "date": "2026-12-29",
           "sales": 5884,
           "salesText": "已售5884"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 6431,
+          "salesText": "已售6431"
         }
       ],
       "group": "小羊胸针",
-      "sales": 5329,
-      "salesText": "已售5329"
+      "sales": 6431,
+      "salesText": "已售6431"
     },
     {
       "id": "6b29e9fcde1d820015ab066e",
@@ -2693,11 +2765,17 @@
           "date": "2026-12-29",
           "sales": 658,
           "salesText": "已售658"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 881,
+          "salesText": "已售881"
         }
       ],
       "group": "小羊胸针",
-      "sales": 492,
-      "salesText": "已售492"
+      "sales": 881,
+      "salesText": "已售881"
     },
     {
       "id": "6b1abab9b8ed580001701959",
@@ -2738,18 +2816,24 @@
           "date": "2026-12-29",
           "sales": 1069,
           "salesText": "已售1069"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 1136,
+          "salesText": "已售1136"
         }
       ],
       "group": "懒羊羊钩织diy材料包",
-      "sales": 992,
-      "salesText": "已售992"
+      "sales": 1136,
+      "salesText": "已售1136"
     },
     {
       "id": "6b20e183417d6c0001536760",
       "url": "https://www.xiaohongshu.com/goods-detail/6b20e183417d6c0001536760",
       "xsecToken": "XBCIzNWP2PQITFY1T0lM5SjRAuVmAyKByc72089KROrM4=",
       "name": "2027新年心愿卡可爱小羊春节装饰墙面布置新年装饰品年会活动道具",
-      "price": 10,
+      "price": 10.0,
       "shopName": "印小印的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6a82c1af84734c0015d41c8b",
       "shopSalesText": "已售4675",
@@ -2771,11 +2855,17 @@
           "date": "2026-12-29",
           "sales": 2903,
           "salesText": "已售2903"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 3017,
+          "salesText": "已售3017"
         }
       ],
       "group": "备选选品",
-      "sales": 2695,
-      "salesText": "已售2695"
+      "sales": 3017,
+      "salesText": "已售3017"
     },
     {
       "id": "6b2fa78dfb864500154a4eea",
@@ -2798,11 +2888,17 @@
           "date": "2026-12-29",
           "sales": 99,
           "salesText": "已售99"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 117,
+          "salesText": "已售117"
         }
       ],
       "group": "小羊胸针",
-      "sales": 87,
-      "salesText": "已售87"
+      "sales": 117,
+      "salesText": "已售117"
     },
     {
       "id": "6b2df68d3228800015045d54",
@@ -2825,11 +2921,17 @@
           "date": "2026-12-29",
           "sales": 59,
           "salesText": "已售59"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 65,
+          "salesText": "已售65"
         }
       ],
       "group": "发光发夹",
-      "sales": 51,
-      "salesText": "已售51"
+      "sales": 65,
+      "salesText": "已售65"
     },
     {
       "id": "6b2badf11fa4f00015c903a9",
@@ -2846,9 +2948,17 @@
           "date": "2026-12-29",
           "sales": 978,
           "salesText": "已售978"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 1244,
+          "salesText": "已售1244"
         }
       ],
-      "group": "小羊胸针"
+      "group": "小羊胸针",
+      "sales": 1244,
+      "salesText": "已售1244"
     },
     {
       "id": "6b28d3dfaf33e0000142b96e",
@@ -2865,16 +2975,24 @@
           "date": "2026-12-29",
           "sales": 2044,
           "salesText": "已售2044"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 2597,
+          "salesText": "已售2597"
         }
       ],
-      "group": "发光发夹"
+      "group": "发光发夹",
+      "sales": 2597,
+      "salesText": "已售2597"
     },
     {
       "id": "6b26aa758bbabc0001da2a9b",
       "url": "https://www.xiaohongshu.com/goods-detail/6b26aa758bbabc0001da2a9b",
       "xsecToken": "XBoQXGgYW2bydYC9t3U2lbo6Aw7ChUp_C8e6FfCJ9Wgpk=",
       "name": "朝羊【新年礼物】毛绒香氛公仔玩偶三羊圣诞送女友z闺蜜生日xs",
-      "price": 59,
+      "price": 59.0,
       "shopName": "朝羊在外地的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6b2692743b094e001520512d",
       "shopSalesText": "已售1569",
@@ -2884,28 +3002,38 @@
           "date": "2026-12-29",
           "sales": 2128,
           "salesText": "已售2128"
+        },
+        {
+          "time": "2026-12-30 23:06:05",
+          "date": "2026-12-30",
+          "sales": 2886,
+          "salesText": "已售2886"
         }
       ],
-      "group": "备选选品"
+      "group": "备选选品",
+      "sales": 2886,
+      "salesText": "已售2886"
     },
     {
       "id": "6b2629585c8cff00012225da",
       "url": "https://www.xiaohongshu.com/goods-detail/6b2629585c8cff00012225da",
       "xsecToken": "XBCnBykpcdjwflJGiOsPDU965KUxZWmobz5K5aXwSV-2c=",
       "name": "高定款刺绣新中式发夹新年烟花氛围发光甜美盘发侧边夹国风发饰",
-      "price": 39.9,
+      "price": 19.9,
       "shopName": "暖暖的新意的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6aa92b02f3d4930015fbc630",
       "shopSalesText": "已售269",
       "history": [
         {
+          "time": "2026-12-30 23:06:05",
           "date": "2026-12-30",
-          "time": "2026-12-30 10:14:13",
-          "sales": 155,
-          "salesText": "已售155"
+          "sales": 189,
+          "salesText": "已售189"
         }
       ],
-      "group": "发光发夹"
+      "group": "发光发夹",
+      "sales": 189,
+      "salesText": "已售189"
     }
   ]
 }
