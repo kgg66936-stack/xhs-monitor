@@ -2466,7 +2466,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b275922a7e14a00011d6310",
       "xsecToken": "XBbPEL-o6H9GN4XfQpDS-yDTw1rp7z3CcWjIWmQVBVjSU=",
       "name": "岱野·原创小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
-      "price": 15.0,
+      "price": 15,
       "shopName": "岱野Daiwild的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6ac5fa10d6e6a00015bf1be3",
       "shopSalesText": "已售619",
@@ -2568,7 +2568,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b2aa5fe02a0170001c504f1",
       "xsecToken": "XB3_uAJUN25PM-GoNVCHj3s9bvL0hUEn9QG0X9GaQ5uJA=",
       "name": "【前50单15】小羊胸针冬日文艺可爱森系百搭日常通勤气质别针配饰",
-      "price": 29.0,
+      "price": 29,
       "shopName": "贩卖饰光的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/692be7931c548b0015132feb",
       "shopSalesText": "已售9751",
@@ -2748,7 +2748,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b20e183417d6c0001536760",
       "xsecToken": "XBCIzNWP2PQITFY1T0lM5SjRAuVmAyKByc72089KROrM4=",
       "name": "2027新年心愿卡可爱小羊春节装饰墙面布置新年装饰品年会活动道具",
-      "price": 10.0,
+      "price": 10,
       "shopName": "印小印的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6a82c1af84734c0015d41c8b",
       "shopSalesText": "已售4675",
@@ -2873,7 +2873,7 @@
       "url": "https://www.xiaohongshu.com/goods-detail/6b26aa758bbabc0001da2a9b",
       "xsecToken": "XBoQXGgYW2bydYC9t3U2lbo6Aw7ChUp_C8e6FfCJ9Wgpk=",
       "name": "朝羊【新年礼物】毛绒香氛公仔玩偶三羊圣诞送女友z闺蜜生日xs",
-      "price": 59.0,
+      "price": 59,
       "shopName": "朝羊在外地的店",
       "shopUrl": "https://www.xiaohongshu.com/shop/6b2692743b094e001520512d",
       "shopSalesText": "已售1569",
@@ -2883,6 +2883,25 @@
           "date": "2026-12-29",
           "sales": 2128,
           "salesText": "已售2128"
+        }
+      ],
+      "group": "备选选品"
+    },
+    {
+      "id": "6b2629585c8cff00012225da",
+      "url": "https://www.xiaohongshu.com/goods-detail/6b2629585c8cff00012225da",
+      "xsecToken": "XBCnBykpcdjwflJGiOsPDU965KUxZWmobz5K5aXwSV-2c=",
+      "name": "高定款刺绣新中式发夹新年烟花氛围发光甜美盘发侧边夹国风发饰",
+      "price": 39.9,
+      "shopName": "暖暖的新意的店",
+      "shopUrl": "https://www.xiaohongshu.com/shop/6aa92b02f3d4930015fbc630",
+      "shopSalesText": "已售269",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "time": "2026-12-30 10:14:13",
+          "sales": 155,
+          "salesText": "已售155"
         }
       ],
       "group": "备选选品"
